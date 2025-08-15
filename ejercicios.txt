@@ -1,0 +1,101 @@
+Nivel 1 – Calentamiento (inputs, concatenación, conversiones)
+
+    Pide tu nombre y apellido por separado y muéstralos juntos con + (concatenación simple).
+
+    Pide tu edad y muéstrala dentro de una frase usando f-strings.
+
+    Pide un número decimal, conviértelo a entero con int() y muéstralo.
+
+    Pide dos números enteros y muestra la suma usando format().
+
+Nivel 2 – Primeras operaciones y strings
+
+    Pide dos números enteros y muestra:
+
+        Suma, resta, multiplicación, división normal, división al piso, módulo y potencia.
+
+    Pide una frase, muéstrala:
+
+        En mayúsculas con .upper()
+
+        En minúsculas con .lower()
+
+        Separada por espacios usando .split()
+
+    Pide una frase y una letra, y muestra:
+
+        En qué índice aparece esa letra por primera vez (.index() o .find()).
+
+        Si no aparece, muestra "No encontrada".
+
+Nivel 3 – Listas y manipulación
+
+    Pide 3 comidas favoritas y guárdalas en una lista.
+
+        Luego agrega una cuarta con .append()
+
+        Elimina la primera con .pop()
+
+        Muestra la lista final.
+
+    Pide dos listas de 3 números cada una y:
+
+        Únelas en una sola lista
+
+        Ordena la lista resultante con .sort()
+
+        Invierte el orden con .reverse().
+
+Nivel 4 – Diccionarios
+
+    Crea un diccionario que guarde:
+
+        Nombre, apellido, edad y ciudad (todos por input)
+
+        Muestra solo la ciudad y la edad.
+
+    Crea un diccionario con dos claves:
+
+        "colores" con una lista de 3 colores
+
+        "numeros" con un diccionario que tenga "pares" y "impares" como claves.
+
+        Muestra el segundo color y todos los impares.
+
+Nivel 5 – Tuplas y sets
+
+    Crea una tupla (x, y) con dos números ingresados por el usuario y muéstralos por separado usando desempaquetado.
+
+    Crea un set con 3 nombres, agrega uno más, elimina otro y muestra el set final.
+
+Nivel 6 – Ejercicios integradores
+
+    Calculadora de comisiones
+
+        Pide: nombre, matrícula y ventas del mes (float).
+
+        Calcula la comisión del 13% redondeada a 2 decimales.
+
+        Muestra el resultado con un mensaje usando f-string.
+
+    Analizador de texto
+
+        Pide un texto largo.
+
+        Muestra cuántos caracteres tiene (len).
+
+        Muestra si la palabra "python" está en el texto.
+
+        Reemplaza una palabra del texto con .replace() y muéstralo.
+
+    Sistema de registro
+
+        Pide nombre, apellido, edad y ciudad.
+
+        Guarda todo en un diccionario.
+
+        Guarda el diccionario dentro de una lista de usuarios.
+
+        Pide otro usuario y guárdalo igual.
+
+        Muestra la lista final de usuarios.
