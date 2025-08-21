@@ -18,4 +18,3 @@ mayor_menor.reverse()
 
 print(mayor_menor)
 
-
