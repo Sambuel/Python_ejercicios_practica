@@ -254,69 +254,20 @@ print(dic)
 
 ## Sistema de registro: Pide nombre, apellido, edad y ciudad, Guarda todo en un diccionario, Guarda el diccionario dentro de una lista de usuarios, Pide otro usuario y guárdalo igual, Muestra la lista final de usuarios.
 
+name = input("Dime tu nombre:").lower()
+last_name = input("Dime tu apellido:").lower()
+town = input("Dime tu ciudad:").lower()
 
+dic = {"name":name,"lastName":last_name,"town":town}
 
+name_second = input("Dime tu nombre:").lower()
+last_name_second = input("Dime tu apellido:").lower()
+second_twon = input("Dime tu ciudad:").lower()
 
+dic_two = {"name":name_second,"lastName":last_name_second,"town":second_twon}
 
+user_list = [dic,dic_two]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-     
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+print(user_list)
 
 
